@@ -1,0 +1,26 @@
+{
+  "locale": "EN",
+  "nav": {
+    "products": "Products",
+    "cart": "Cart",
+    "signupLogin": "Signup / Login"
+  },
+  "auth": {
+    "loggedInAs": "Logged in as",
+    "invalidMessage": "Your email or password is incorrect"
+  },
+  "search": {
+    "terms": ["dress", "top", "jean"],
+    "placeholder": "Search Product",
+    "noResults": "no results"
+  },
+  "cart": {
+    "added": "Added!",
+    "viewCart": "View Cart"
+  },
+  "checkout": {
+    "reviewOrder": "Review Your Order",
+    "pay": "Pay",
+    "orderPlaced": "Order Placed!"
+  }
+}

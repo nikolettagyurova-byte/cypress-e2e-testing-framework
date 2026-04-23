@@ -1,0 +1,7 @@
+{
+  "invalidLogin": {
+    "email": "nonexistent_user_12345@example.com",
+    "password": "WrongPassword!"
+  },
+  "notes": "Valid users are created at runtime via /api/createAccount to avoid committing credentials."
+}

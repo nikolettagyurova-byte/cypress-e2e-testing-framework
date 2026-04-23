@@ -1,0 +1,37 @@
+{
+  "name": "cypress-e2e-testing-framework",
+  "version": "1.0.0",
+  "description": "Portfolio-ready Cypress E2E framework with env-driven configs (language / location / device), light Page Objects, reusable commands and HTML reports.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run",
+    "test:chrome": "cypress run --browser chrome",
+    "test:mobile": "cross-env DEVICE=mobile cypress run",
+    "test:tablet": "cross-env DEVICE=tablet cypress run",
+    "test:fr": "cross-env LANGUAGE=FR LOCATION=FR cypress run",
+    "test:mobile:fr": "cross-env DEVICE=mobile LANGUAGE=FR LOCATION=FR cypress run",
+    "test:auth": "cypress run --spec \"cypress/e2e/auth/**/*.cy.js\"",
+    "test:search": "cypress run --spec \"cypress/e2e/search/**/*.cy.js\"",
+    "test:cart": "cypress run --spec \"cypress/e2e/cart/**/*.cy.js\"",
+    "test:checkout": "cypress run --spec \"cypress/e2e/checkout/**/*.cy.js\"",
+    "test:api": "cypress run --spec \"cypress/e2e/api/**/*.cy.js\"",
+    "test:smoke": "cypress run --spec \"cypress/e2e/auth/**/*.cy.js,cypress/e2e/navigation/**/*.cy.js,cypress/e2e/search/**/*.cy.js\"",
+    "lint": "eslint \"cypress/**/*.js\" \"config/**/*.js\"",
+    "format": "prettier --write \"cypress/**/*.js\" \"config/**/*.js\" \"*.js\""
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "cypress": "^13.15.2",
+    "cypress-mochawesome-reporter": "^3.8.2",
+    "dotenv": "^16.6.1",
+    "eslint": "^8.57.1",
+    "eslint-plugin-cypress": "^3.6.0",
+    "prettier": "^3.4.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

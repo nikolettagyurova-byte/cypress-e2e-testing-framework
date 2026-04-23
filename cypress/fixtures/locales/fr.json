@@ -1,0 +1,26 @@
+{
+  "locale": "FR",
+  "nav": {
+    "products": "Produits",
+    "cart": "Panier",
+    "signupLogin": "Inscription / Connexion"
+  },
+  "auth": {
+    "loggedInAs": "Connecté en tant que",
+    "invalidMessage": "Votre e-mail ou mot de passe est incorrect"
+  },
+  "search": {
+    "terms": ["robe", "haut", "jean"],
+    "placeholder": "Rechercher un produit",
+    "noResults": "aucun résultat"
+  },
+  "cart": {
+    "added": "Ajouté !",
+    "viewCart": "Voir le panier"
+  },
+  "checkout": {
+    "reviewOrder": "Vérifiez votre commande",
+    "pay": "Payer",
+    "orderPlaced": "Commande passée !"
+  }
+}
